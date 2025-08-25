@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    // Estrutura
+    "rootDir": "src",
+    "outDir": "build",
+
+    // Ambiente Node + CommonJS
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": ["node"], // agora reconhece APIs do Node
+    "lib": ["ES2020"],
+
+    // Saída e mapeamento
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Checagem e estilo
+    "strict": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    // Integração com libs JS
+    "esModuleInterop": true,
+    "allowJs": true,
+    "resolveJsonModule": true,
+
+    // IMPORTANTE: remova estas duas para não gerar conflito visual
+    // "verbatimModuleSyntax": true,
+    // "isolatedModules": true
+
+    // JSX não precisa aqui (se não usa React no backend)
+    // "jsx": "react-jsx"
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build"]
+}
